@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-13T09:18+00:00",
+ "actualizado": "2026-12-20T00:03+00:00",
  "hitos": {
   "decreto": {
    "fecha": "2025-10-21",
@@ -890,8 +890,8 @@
   "vigente_actual": {
    "anio": 2026,
    "millones": 37960.8,
-   "sistema_millones": 6209152.0,
-   "bajado": "2026-12-13"
+   "sistema_millones": 6209162.0,
+   "bajado": "2026-12-20"
   }
  },
  "gobiernos": [
@@ -1088,14 +1088,14 @@
    "bajado": "2026-10-11"
   },
   "2026": {
-   "devengado": 5311820.549,
-   "vigente": 6209152.044,
-   "devengado_inciso5": 5307548.925,
-   "unaj_devengado": 41722.864,
+   "devengado": 6055048.251,
+   "vigente": 6209162.044,
+   "devengado_inciso5": 6050621.896,
+   "unaj_devengado": 47576.239,
    "unaj_vigente": 37960.775,
-   "filas": 394,
+   "filas": 396,
    "url": "https://dgsiaf-repo.mecon.gob.ar/repository/pa/datasets/2026/credito-anual-2026.zip",
-   "bajado": "2026-12-13"
+   "bajado": "2026-12-20"
   }
  }
 }
